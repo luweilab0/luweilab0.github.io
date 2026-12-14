@@ -50,3 +50,17 @@
 @media (min-width:1101px) {
   #sub-research { width:360px; max-height:calc(100svh - 110px); overflow-y:auto; }
 }
+.member-bio {
+  margin: 14px auto 0;
+  max-width: 34ch;
+  color: #435750;
+  font-size: 14px;
+  line-height: 1.65;
+  text-wrap: pretty;
+  text-align: left;
+}
+.principal .member-bio { max-width: 56ch; text-align: center; }
+@media (max-width: 600px) {
+  .people-grid { grid-template-columns: 1fr; }
+  .person .role { min-height: 0; }
+}

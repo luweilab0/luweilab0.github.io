@@ -41,7 +41,9 @@ def make(page,lang):
  def email(p):return f'<a class="email" href="mailto:{ESC(p["email"])}">{ESC(p["email"])}</a>' if p['email'] else '<div class="email empty-field"></div>'
  def person(p,pi=False):
   name=f'<a href="{link("wei-lu")}">{ESC(v(p["name"]))}</a>' if pi else ESC(v(p['name']))
-  return f'<article class="person {"principal" if pi else ""}" id="{p["id"]}">{img(p,pi)}<h3>{name}</h3><p class="role">{ESC(v(D["pi"]["title"]) if pi else v(p["role"]))}</p>{email(p)}'+(f'<a class="profile-link" href="{link("wei-lu")}">{t("profile")} <span aria-hidden="true">→</span></a>' if pi else '')+'</article>'
+  intro=v(p['bio'])
+  bio=f'<p class="member-bio">{ESC(intro)}</p>' if intro else ''
+  return f'<article class="person {"principal" if pi else ""}" id="{p["id"]}">{img(p,pi)}<h3>{name}</h3><p class="role">{ESC(v(D["pi"]["title"]) if pi else v(p["role"]))}</p>{email(p)}{bio}'+(f'<a class="profile-link" href="{link("wei-lu")}">{t("profile")} <span aria-hidden="true">→</span></a>' if pi else '')+'</article>'
  nav=''
  for n in NAV:
   active=' aria-current="page"' if n==page or (page=='wei-lu' and n=='members') or (page in GALLERY_PAGES and n=='gallery') or (page in RESEARCH_PAGES and n=='research') else ''
