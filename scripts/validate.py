@@ -66,7 +66,7 @@ assert len(people)==19
 assert next(i for i,p in enumerate(people) if p['group']=='Associate Researcher')<next(i for i,p in enumerate(people) if p['group']=='Assistant Researcher')
 assert len([p for p in people if p['photo']])==19
 assert next(p for p in people if p['id']=='liming-qin')['photo']
-assert next(p for p in people if p['id']=='sifei-qin')['email']==''
+assert next(p for p in people if p['id']=='sifei-qin')['email']=='qsf414@126.com'
 assert (ROOT/'CNAME').read_text().strip()=='luweilab.com'
 assert len(json.loads((ROOT/'data/publications.json').read_text(encoding='utf-8')))==10
 for p in (ROOT/'assets/images').rglob('*'):

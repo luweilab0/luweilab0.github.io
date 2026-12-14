@@ -42,8 +42,8 @@
     },
     "email": "qinliming@smart.org.cn",
     "bio": {
-      "zh": "",
-      "en": ""
+      "zh": "我结合电生理、成像、光纤记录和行为学实验，研究神经精神疾病的神经免疫机制。",
+      "en": "I use electrophysiology, imaging, fiber photometry and behavioral assays to study neuroimmune mechanisms in neuropsychiatric disorders."
     },
     "photo": "assets/images/people/liming-qin.webp",
     "id": "liming-qin",
@@ -166,7 +166,7 @@
       "zh": "秦思飞",
       "en": "Sifei Qin"
     },
-    "email": "",
+    "email": "qsf414@126.com",
     "bio": {
       "zh": "我研究神经环路和 GABAᴀ 受体亚基在情绪处理与精神疾病中的作用。",
       "en": "I study how neural circuits and GABAᴀ receptor subunits contribute to emotional processing and psychiatric disorders."
@@ -204,8 +204,8 @@
     },
     "email": "yuanyuan@smart.org.cn",
     "bio": {
-      "zh": "",
-      "en": ""
+      "zh": "我用钙成像研究小鼠大脑如何将外界刺激转化为感觉信号。",
+      "en": "I use calcium imaging to study how the mouse brain converts external stimuli into sensory signals."
     },
     "photo": "assets/images/people/yuan-yuan.webp",
     "id": "yuan-yuan",
