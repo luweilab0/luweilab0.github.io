@@ -62,8 +62,23 @@ def make(page,lang):
   body=f'<main id="content" class="home-main"><div class="hero-copy"><h1>{v(D["home"]["title"])}</h1><p>{v(D["home"]["intro"])}</p><a class="outline-button" href="{link("research")}">{v(D["home"]["button"])}</a></div></main>'
  elif page=='research':
   paragraphs=''.join(f'<p>{ESC(v(p)).replace("GABA_A", "GABA<sub>A</sub>")}</p>' for p in D['research']['intro'])+f'<h2>{t("methods")}</h2><p>{ESC(v(D["research"]["methods"]))}</p>'
-  aside=f'<aside class="research-aside"><h2>{t("areas")}</h2><ul>'+''.join(f'<li><a href="{link('research/'+a["id"])}">{ESC(v(a["title"]))}</a></li>' for a in D['research']['areas'])+'</ul></aside>'
-  sections=''.join(f'<section class="research-section" id="{a["id"]}"><span class="section-number" aria-hidden="true">0{i+1}</span><div><h2><a href="{link('research/'+a["id"])}">{ESC(v(a["title"]))}</a></h2><p>{ESC(v(a["text"]))}</p><a class="project-link" href="{link('research/'+a["id"])}">{t("read-project")} <span aria-hidden="true">→</span></a></div></section>' for i,a in enumerate(D['research']['areas']))
+  aside=f'<aside class="research-aside"><h2>{t("areas")}</h2>'
+  sections=''
+  for i,a in enumerate(D['research']['areas'],1):
+   if 'category_heading' in a:
+    heading=ESC(v(a['category_heading']))
+    if i>1:
+     aside+='</ul>'
+    aside+=f'<h3>{heading}</h3><ul>'
+    sections+=f'<h2 class="category-heading">{heading}</h2>'
+   url=link('research/'+a['id'])
+   title_link=f'<a href="{url}">{ESC(v(a["title"]))}</a>'
+   aside+=f'<li>{title_link}</li>'
+   sections+=f'''<section class="research-section" id="{a['id']}">
+    <span class="section-number" aria-hidden="true">{i:02}</span>
+    <div><h3>{title_link}</h3><p>{ESC(v(a['text']))}</p>
+    <a class="project-link" href="{url}">{t('read-project')} <span aria-hidden="true">→</span></a></div></section>'''
+  aside+='</ul></aside>'
   body=f'<main id="content" class="page research-page"><h1 class="page-title">{t(page)}</h1><div class="research-overview"><div class="prose">{paragraphs}</div>{aside}</div><div class="research-sections">{sections}</div></main>'
  elif page in RESEARCH_PAGES:
   area=next(a for a in D['research']['areas'] if page=='research/'+a['id'])
@@ -77,7 +92,7 @@ def make(page,lang):
    w,h=area['image_size']
    media=f'<figure class="research-illustration"><img src="{asset(area["image"])}" alt="{ESC(v(area["title"])+" · "+label)}" width="{w}" height="{h}" loading="eager" decoding="async"><figcaption>{label}</figcaption></figure>'
   paragraphs=''.join(f'<p>{ESC(text)}</p>'+(video if i==1 else '') for i,text in enumerate(area.get('paragraphs',{}).get(lang,[])))
-  body=f'<main id="content" class="page research-detail">{media}<article class="research-article"><h1 class="page-title">{ESC(v(area["title"]))}</h1><div class="prose">{paragraphs}</div><a class="research-back" href="{link("research")}">← {t("research-back")}</a></article></main>'
+  body=f'<main id="content" class="page research-detail">{media}<article class="research-article"><h1 class="page-title">{ESC(v(area.get("detail_title",area["title"])))}</h1><div class="prose">{paragraphs}</div><a class="research-back" href="{link("research")}">← {t("research-back")}</a></article></main>'
  elif page=='members':
   groups=[]
   for p in PEOPLE[1:]:

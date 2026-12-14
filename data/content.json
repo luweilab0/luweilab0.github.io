@@ -51,7 +51,25 @@
         "image_size": [
           1400,
           540
-        ]
+        ],
+        "category_heading": {
+          "zh": "分子与细胞神经科学",
+          "en": "Molecular and Cellular Neuroscience"
+        },
+        "paragraphs": {
+          "zh": [
+            "GABAᴀ 受体是哺乳动物中枢神经系统中主要的抑制性神经递质受体，在调节神经元兴奋性、突触传递和神经网络活动中发挥关键作用。GABA 能信号传递异常与癫痫、焦虑、失眠等多种神经系统和精神疾病以及神经发育障碍有关。",
+            "我们致力于发现并解析调控受体特性和 GABA 能神经传递的新型 GABAᴀ 受体辅助亚基及相关分子靶点。我们研究这些分子发挥调控作用的分子与细胞机制，以及它们如何影响受体的组装、转运、细胞膜表面表达、药理特性和生理功能。",
+            "我们结合分子生物学、生物化学、电生理学、细胞生物学和动物模型，研究 GABAᴀ 受体与辅助蛋白之间的功能相互作用，探索这些相互作用如何调节受体活性，以及它们在神经系统和精神疾病发生发展中的作用。",
+            "我们也致力于将基础研究成果转化为治疗策略。通过发现并验证新的分子靶点，我们希望为治疗干预开辟新途径，推动靶向 GABA 能信号通路的创新药物研发，最终将受体生物学的基础发现转化为更具选择性、更有效的治疗方法。"
+          ],
+          "en": [
+            "GABAᴀ receptors are the major inhibitory neurotransmitter receptors in the mammalian central nervous system and play essential roles in regulating neuronal excitability, synaptic transmission, and neural network activity. Dysfunction of GABAergic signaling has been implicated in a broad range of neurological and psychiatric disorders, including epilepsy, anxiety, insomnia, and other neurodevelopmental and neuropsychiatric conditions.",
+            "Our laboratory focuses on the discovery and functional characterization of novel GABAᴀ receptor auxiliary subunits and associated molecular targets that modulate receptor properties and GABAergic neurotransmission. In addition to investigating the molecular and cellular mechanisms underlying their regulatory functions, we aim to understand how these newly identified molecules influence receptor assembly, trafficking, membrane expression, pharmacological properties, and physiological functions.",
+            "Using a combination of molecular biology, biochemistry, electrophysiology, cell biology, and animal models, we investigate the functional interactions between GABAᴀ receptors and their auxiliary proteins. We seek to elucidate how these interactions regulate receptor activity and contribute to the development and progression of neurological and psychiatric disorders.",
+            "Importantly, our research extends beyond basic molecular and functional studies toward translational applications. By identifying and validating novel molecular targets, we aim to establish new strategies for therapeutic intervention and facilitate the development of innovative drugs targeting GABAergic signaling. Ultimately, our goal is to bridge fundamental discoveries in receptor biology with the development of more selective and effective therapeutic approaches for neurological and psychiatric diseases."
+          ]
+        }
       },
       {
         "id": "understudied-subunits",
@@ -67,7 +85,23 @@
         "image_size": [
           1400,
           539
-        ]
+        ],
+        "paragraphs": {
+          "zh": [
+            "A 型 γ-氨基丁酸受体（GABAᴀ 受体）是五聚体配体门控离子通道，由 19 种亚基（包括 α1–6、β1–3、γ1–3、ρ1–3、δ、ε、π、θ 等）中的不同成员组合而成。亚基组合赋予受体不同的药理特性和生理功能。α、β、γ 等经典亚基已有较深入的研究，而含 δ、ε、π、θ 等非经典亚基的天然受体组成及其生理功能仍有待阐明。我们系统研究这些非经典亚基的分子特征及其在突触传递中的作用，以拓展对 GABAᴀ 受体介导的抑制性突触传递的认识。",
+            "为解析这些非经典受体在脑发育和神经环路中的调控作用，我们将结合单细胞 RNA 测序和免疫荧光组织化学，描绘它们在不同脑区和细胞亚型中的分布，并利用免疫共沉淀、膜蛋白提取和蛋白质组学分析天然受体的组装特性。在功能层面，我们将结合膜片钳电生理记录、光遗传学、化学遗传学和基因编辑小鼠模型，研究这些受体在突触前和突触后介导的抑制性突触传递及其可塑性。",
+            "在明确细胞与突触功能的基础上，我们将结合在体多通道电生理记录、光纤钙信号记录和神经递质探针技术，运用焦虑、抑郁及学习记忆等行为范式，研究这些受体在生理和病理状态（如情绪障碍与神经发育异常）下的功能。我们希望由此理解大脑内源性抑制系统的多样性，为相关神经系统疾病的靶向干预提供理论依据。"
+          ],
+          "en": [
+            "γ-Aminobutyric acid type A receptors (GABAᴀRs) are pentameric ligand-gated ion channels composed of 19 different subunits (α1–6, β1–3, γ1–3, ρ1–3, δ, ε, π, θ, etc.). Different subunit combinations confer markedly distinct pharmacological properties and physiological functions on the receptors. At present, research on classical subunits such as α, β, and γ has been relatively in-depth, but the native receptor composition and physiological functions of non-canonical subunits such as δ, ε, π, and θ remain unresolved. One of the major research directions of our laboratory is precisely to focus on these non-canonical GABAᴀ subunits, aiming to systematically elucidate their molecular characteristics and synaptic transmission functions, thereby expanding the functional boundaries of GABAᴀR-mediated inhibitory synaptic transmission.",
+            "To systematically dissect the regulatory roles of these non-canonical receptors in brain development and neural circuits, we will adopt a multidimensional, cross-level research strategy. Using single-cell RNA sequencing (scRNA-seq) and immunofluorescence histochemistry, we will precisely map their brain-region distribution and cellular subtype localization; combined with co-immunoprecipitation (Co-IP), membrane protein extraction, and proteomics, we will analyze their native receptor assembly properties. At the functional level, relying on patch-clamp electrophysiological recordings, combined with optogenetics/chemogenetics and gene-edited mouse models, we will deeply investigate the pre- and postsynaptic inhibitory synaptic transmission functions mediated by these non-canonical receptors and their plasticity.",
+            "On the basis of clarifying their cellular and synaptic functions, our research group will further combine in vivo multi-channel electrophysiological recordings with fiber photometry calcium imaging/neurotransmitter probe technology, together with multiple emotional and cognitive behavioral paradigms such as anxiety, depression, and learning and memory models, to systematically elucidate the functional significance of these non-canonical GABAᴀ receptors under physiological and pathological conditions (e.g., mood disorders and neurodevelopmental abnormalities). We expect that these studies will provide new perspectives for understanding the diversity of the brain’s endogenous inhibitory system and provide a solid theoretical foundation for targeted interventions in related neurological diseases."
+          ]
+        },
+        "detail_title": {
+          "en": "Non-canonical GABAᴀ receptor subunits: functions and mechanisms",
+          "zh": "非经典 GABAᴀ 受体亚基的功能与机制"
+        }
       },
       {
         "id": "immune-regulation",
@@ -99,7 +133,11 @@
         "image_size": [
           1400,
           539
-        ]
+        ],
+        "category_heading": {
+          "zh": "系统与计算神经科学",
+          "en": "Systems and Computational Neuroscience"
+        }
       },
       {
         "id": "brain-systems",
@@ -132,6 +170,26 @@
           1400,
           539
         ]
+      },
+      {
+        "id": "targeted-drug-development",
+        "title": {
+          "en": "Targeted Drug Development for Brain Disorders",
+          "zh": "脑疾病靶向药物研发"
+        },
+        "text": {
+          "en": "We explore how molecular targets identified in the lab can guide the development of new treatments for brain disorders.",
+          "zh": "我们探索如何利用实验室发现的分子靶点，开发治疗脑疾病的新药。"
+        },
+        "image": "assets/images/research/6_targeted-drug-development.webp",
+        "image_size": [
+          1400,
+          539
+        ],
+        "category_heading": {
+          "zh": "转化神经科学与药物研发",
+          "en": "Translational Neuroscience and Drug Development"
+        }
       }
     ],
     "methods": {
