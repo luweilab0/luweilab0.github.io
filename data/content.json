@@ -137,6 +137,16 @@
         "category_heading": {
           "zh": "系统与计算神经科学",
           "en": "Systems and Computational Neuroscience"
+        },
+        "paragraphs": {
+          "zh": [
+            "靶向 GABAᴀ 受体的药物如何作用于特定神经元群体和神经环路，进而调节情绪状态、觉醒与意识？我们从 GABA 能抑制性突触出发，结合分子神经科学与系统神经科学的方法，研究 GABAᴀ 受体精神药理作用背后的神经环路机制。我们关注受体亚基组成、分子调控和药理特性的差异如何影响抑制性突触传递，以及这些影响如何通过局部环路的动态变化和脑区间的相互作用，产生不同的生理与行为效应。",
+            "我们在焦虑、抑郁、睡眠和全身麻醉等情境下研究这些问题。我们探索不同的 GABAᴀ 受体亚型及其辅助亚基如何使不同神经元群体和神经环路对药物表现出不同的敏感性，以及药物引起的抑制性突触传递变化如何重塑神经元群体活动、脑区间通信和脑状态转换。我们结合分子遗传学、离体电生理、在体神经活动记录和行为分析，从突触、细胞和环路三个层面解析药物作用的神经生物学基础。通过选择性调控特定细胞类型和投射通路，我们进一步检验特定神经元群体和环路在产生不同药理效应中的因果作用。"
+          ],
+          "en": [
+            "How do drugs targeting GABAᴀ receptors modulate specific neuronal populations and neural circuits to regulate affective states, arousal, and consciousness? Taking GABAergic inhibitory synapses as our starting point, we integrate molecular and systems neuroscience approaches to investigate the neural circuit mechanisms underlying GABAᴀ receptor psychopharmacology. Our research focuses on understanding how differences in receptor subunit composition, molecular regulation, and pharmacological properties shape inhibitory synaptic transmission and how these effects are translated into distinct physiological and behavioral outcomes through local circuit dynamics and interregional interactions.",
+            "Anxiety, depression, sleep, and general anesthesia provide important experimental contexts for addressing these questions. We investigate how distinct GABAᴀ receptor subtypes and their auxiliary subunits confer differential pharmacological sensitivity across neuronal populations and neural circuits, and how drug-induced changes in inhibitory synaptic transmission reshape neuronal population dynamics, interregional communication, and brain state transitions. By integrating molecular genetics, ex vivo electrophysiology, in vivo recordings of neural activity, and behavioral analyses, we aim to elucidate the neurobiological basis of drug action at the synaptic, cellular, and circuit levels. Using cell type- and projection-specific manipulations of neural circuits, we seek to establish the causal contributions of defined neuronal populations and circuits to distinct pharmacological effects."
+          ]
         }
       },
       {
