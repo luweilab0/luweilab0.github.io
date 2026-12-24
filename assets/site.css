@@ -66,7 +66,9 @@
 }
 .equipment-link { display:inline-block; margin-top:20px; color:#145b5c; text-decoration:underline; text-underline-offset:4px; }
 .equipment { margin-top:40px; border-top:1px solid var(--line); padding-top:24px; }
-.equipment h2 { font-size:23px; color:#104c50; margin:0 0 22px; }
+.equipment-heading { margin:36px 0 0; padding:14px 20px; background:#104c50; color:white; font-size:clamp(23px,2.2vw,29px); line-height:1.35; }
+.equipment-heading + .equipment { margin-top:26px; border:0; padding-top:0; }
+.equipment h3 { font-size:21px; color:#104c50; margin:0 0 22px; }
 .equipment figcaption { line-height:1.55; }
 @media (min-width: 960px) {
   .equipment .album-grid:has(> :nth-child(3):last-child) { grid-template-columns:repeat(3,minmax(0,1fr)); }

@@ -128,8 +128,10 @@ def make(page,lang):
   if page=='gallery/facilities':
    platform='深圳医学科学院大型仪器共享平台' if lang=='zh' else 'SMART Shared Instrument Platform'
    entries=f'<a class="equipment-link" href="https://equipbooking.smart.org.cn/Home/Index?XPath=000" target="_blank" rel="noopener">{platform} ↗</a>'
+   heading='本实验室设备' if lang=='zh' else 'Our Lab Equipment'
+   entries+=f'<h2 class="equipment-heading">{heading}</h2>'
    for group in json.loads((ROOT/'data/equipment.json').read_text(encoding='utf-8')):
-    entries+=f'<section class="equipment"><h2>{ESC(v(group["title"]))}</h2><div class="album-grid">'
+    entries+=f'<section class="equipment"><h3>{ESC(v(group["title"]))}</h3><div class="album-grid">'
     for photo in group['photos']:
      url=asset(photo['src'])
      caption=ESC(v(photo['caption']))
