@@ -117,7 +117,19 @@
         "image_size": [
           1400,
           539
-        ]
+        ],
+        "paragraphs": {
+          "zh": [
+            "免疫系统对神经活动的调控贯穿中枢神经系统维持稳态和产生行为的全过程，在病理状态下也发挥作用。驻留在脑边界和脑实质中的免疫细胞、承担引流功能的脑膜淋巴系统，以及外周免疫器官向中枢神经系统输送的细胞和信号，共同构成了一个多层次的调控网络。这个网络的作用随生理和病理环境而变化。",
+            "免疫因子如何调节神经活动，是一个迅速发展的新兴研究方向。过去，人们主要将细胞因子视为炎症介质。如今的研究表明，在生理和病理条件下，免疫因子都参与调节突触传递和神经元兴奋性。我们的核心研究问题之一是，免疫因子如何通过调节神经活动，影响感知、动机、学习和决策等大脑基本功能。",
+            "我们首先通过行为实验量化免疫因子引起的行为变化，再利用膜片钳记录分析突触传递和神经元兴奋性的改变。我们将全脑成像与钙信号记录相结合，系统定位对特定免疫因子产生响应的神经元群体，并利用药理学阻断剂和遗传学工具探究下游信号通路。通过综合分析这些不同层面的数据，我们希望阐明免疫因子如何调控特定神经元群体的活动，进而理解它们如何直接影响行为，并为相关疾病探索新的干预策略。"
+          ],
+          "en": [
+            "The regulation of neural activity by the immune system is not confined to pathological states but operates throughout the maintenance of central nervous system homeostasis and the generation of behavioral output. The residence of immune cells at brain borders and within the parenchyma, the structural function of meningeal lymphatic drainage, and the cellular and signaling inputs from peripheral immune organs to the CNS collectively constitute a multi-layered, context-dependent regulatory network.",
+            "The modulation of neural activity by immune factors represents an emerging and rapidly advancing research direction. The traditional view of cytokines as mere inflammatory mediators is being revised: under both physiological and pathological conditions, immune factors participate in the regulation of synaptic transmission and neuronal excitability. Understanding how immune factors modulate neural activity to influence fundamental brain functions—including perception, motivation, learning, and decision-making—constitutes one of our core research directions.",
+            "Technically, we employ behavioral paradigms as a foundation to measure immune factor-induced changes in neurobehavioral outcomes. We further utilize patch-clamp recordings to resolve alterations in synaptic transmission and neuronal excitability, combine whole-brain imaging with calcium signal recordings to systematically localize neuronal populations responsive to specific immune factors, and apply pharmacological blockers and genetic tools to interrogate downstream signaling pathways. Through the integration of multiple techniques and multidimensional analyses, we aim to elucidate how immune factors regulate the activity of defined neuronal populations, thereby providing a foundation for understanding the direct modulation of neurobehavior by immune factors and offering new intervention strategies for related pathological conditions."
+          ]
+        }
       },
       {
         "id": "psychopharmacology",
