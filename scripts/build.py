@@ -125,7 +125,20 @@ def make(page,lang):
  elif page=='gallery' or page in GALLERY_PAGES:
   tabs=f'<nav class="gallery-categories" aria-label="{t("gallery")}">'+''.join(f'<a href="{link(g)}"'+(' aria-current="page"' if page==g else '')+f'>{t(g)} <span aria-hidden="true">→</span></a>' for g in GALLERY_PAGES)+'</nav>'
   entries=''
-  if page=='gallery/life':
+  if page=='gallery/facilities':
+   platform='深圳医学科学院大型仪器共享平台' if lang=='zh' else 'SMART Shared Instrument Platform'
+   entries=f'<a class="equipment-link" href="https://equipbooking.smart.org.cn/Home/Index?XPath=000" target="_blank" rel="noopener">{platform} ↗</a>'
+   for group in json.loads((ROOT/'data/equipment.json').read_text(encoding='utf-8')):
+    entries+=f'<section class="equipment"><h2>{ESC(v(group["title"]))}</h2><div class="album-grid">'
+    for photo in group['photos']:
+     url=asset(photo['src'])
+     caption=ESC(v(photo['caption']))
+     entries+=f'''<figure class="album-photo">
+      <a href="{url}" target="_blank" rel="noopener">
+       <img src="{url}" alt="{caption}" width="{photo['width']}" height="{photo['height']}" loading="lazy" decoding="async">
+      </a><figcaption>{caption}</figcaption></figure>'''
+    entries+='</div></section>'
+  elif page=='gallery/life':
    for a in ALBUMS:
     photos=''.join(f'<figure class="album-photo"><a href="{asset(p["src"])}" target="_blank" rel="noopener"><img src="{asset(p["src"])}" alt="{ESC(v(p["caption"]))}" width="{p["width"]}" height="{p["height"]}" loading="{"eager" if i==0 and a==ALBUMS[0] else "lazy"}" decoding="async"></a><figcaption>{ESC(v(p["caption"]))}</figcaption></figure>' for i,p in enumerate(a['photos']))
     entries+=f'<section class="life-event" id="{a["id"]}"><header class="event-heading"><time datetime="{a["date"]}">{a["date"].replace("-",".")}</time> <span class="event-location">· {ESC(v(a["location"]))}</span><h2>{ESC(v(a["title"]))}</h2></header><div class="album-grid">{photos}</div></section>'

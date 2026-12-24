@@ -64,3 +64,10 @@
   .people-grid { grid-template-columns: 1fr; }
   .person .role { min-height: 0; }
 }
+.equipment-link { display:inline-block; margin-top:20px; color:#145b5c; text-decoration:underline; text-underline-offset:4px; }
+.equipment { margin-top:40px; border-top:1px solid var(--line); padding-top:24px; }
+.equipment h2 { font-size:23px; color:#104c50; margin:0 0 22px; }
+.equipment figcaption { line-height:1.55; }
+@media (min-width: 960px) {
+  .equipment .album-grid:has(> :nth-child(3):last-child) { grid-template-columns:repeat(3,minmax(0,1fr)); }
+}

@@ -1,0 +1,160 @@
+[
+  {
+    "title": {
+      "zh": "电生理与生理监测",
+      "en": "Electrophysiology and physiological monitoring"
+    },
+    "photos": [
+      {
+        "src": "assets/images/equipment/patch-room-c9d98b49.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "膜片钳系统全景 · 共 5 套（AXON 4 套、HEKA 1 套）",
+          "en": "Patch-clamp suite · 5 systems (4 AXON, 1 HEKA)"
+        }
+      },
+      {
+        "src": "assets/images/equipment/patch-8025aa49.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "膜片钳系统 · 正置 3 套、倒置 2 套",
+          "en": "Patch-clamp configurations · 3 upright, 2 inverted"
+        }
+      },
+      {
+        "src": "assets/images/equipment/medusa-eb86357e.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "易格生物 Medusa 动物脑电信号采集系统 · 8 台",
+          "en": "Bio-Signal Technologies Medusa animal EEG systems · 8 units"
+        }
+      },
+      {
+        "src": "assets/images/equipment/dsi-f4393b18.webp",
+        "width": 988,
+        "height": 1000,
+        "caption": {
+          "zh": "DSI 啮齿动物生命体征监测系统",
+          "en": "DSI rodent vital signs monitoring system"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "在体成像与神经环路研究",
+      "en": "In vivo imaging and neural circuits"
+    },
+    "photos": [
+      {
+        "src": "assets/images/equipment/inscopix-3fa4344f.webp",
+        "width": 1500,
+        "height": 968,
+        "caption": {
+          "zh": "Inscopix 双色大规模神经网络成像系统",
+          "en": "Inscopix dual-color imaging system for large neuronal populations"
+        }
+      },
+      {
+        "src": "assets/images/equipment/inper-14226cfd.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "Inper 光遗传与光纤记录系统",
+          "en": "Inper optogenetics and fiber photometry system"
+        }
+      },
+      {
+        "src": "assets/images/equipment/rwd-cd7362dc.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "瑞沃德 68000 系列数显脑立体定位仪 · 3 台",
+          "en": "RWD 68000 series digital stereotaxic instruments · 3 units"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "显微成像与组织制备",
+      "en": "Microscopy and tissue preparation"
+    },
+    "photos": [
+      {
+        "src": "assets/images/equipment/zeiss-4f13d4b7.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "ZEISS 超分辨显微镜",
+          "en": "ZEISS super-resolution microscope"
+        }
+      },
+      {
+        "src": "assets/images/equipment/nikon-12bdc16f.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "Nikon 超高分辨率激光扫描共聚焦显微镜",
+          "en": "Nikon super-resolution laser scanning confocal microscope"
+        }
+      },
+      {
+        "src": "assets/images/equipment/vibratome-5c59c469.webp",
+        "width": 900,
+        "height": 1200,
+        "caption": {
+          "zh": "Leica VT1200 / VT1200 S 振动切片机",
+          "en": "Leica VT1200 / VT1200 S vibrating blade microtome"
+        }
+      },
+      {
+        "src": "assets/images/equipment/cryostat-8fc32805.webp",
+        "width": 1500,
+        "height": 1125,
+        "caption": {
+          "zh": "Leica CM1950 AgProtect 冷冻切片机",
+          "en": "Leica CM1950 AgProtect cryostat"
+        }
+      }
+    ]
+  },
+  {
+    "title": {
+      "zh": "生物分子成像与化合物制备",
+      "en": "Biomolecular imaging and compound preparation"
+    },
+    "photos": [
+      {
+        "src": "assets/images/equipment/cytiva-89d32aff.webp",
+        "width": 900,
+        "height": 1200,
+        "caption": {
+          "zh": "Cytiva Amersham ImageQuant 800 生物分子成像系统",
+          "en": "Cytiva Amersham ImageQuant 800 biomolecular imager"
+        }
+      },
+      {
+        "src": "assets/images/equipment/sepabean-0b1cf503.webp",
+        "width": 900,
+        "height": 1200,
+        "caption": {
+          "zh": "SepaBean 快速液相制备色谱系统",
+          "en": "SepaBean flash chromatography system"
+        }
+      },
+      {
+        "src": "assets/images/equipment/rotary-4654c9bc.webp",
+        "width": 900,
+        "height": 1200,
+        "caption": {
+          "zh": "RE100-Pro LCD 数控旋转蒸发仪",
+          "en": "RE100-Pro LCD digital rotary evaporator"
+        }
+      }
+    ]
+  }
+]
