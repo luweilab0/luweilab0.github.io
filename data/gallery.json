@@ -249,5 +249,109 @@
         }
       }
     ]
+  },
+  {
+    "id": "2026-12-25-inc-annual-retrat-2026",
+    "date": "2026-12-25",
+    "location": {
+      "zh": "深圳",
+      "en": "Shenzhen"
+    },
+    "title": {
+      "zh": "INC Annual Retrat 2026",
+      "en": "INC Annual Retrat 2026"
+    },
+    "photos": [
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/01-8a01e7b0.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "实验室全体合影",
+          "en": "Lab group photo"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/02-0b2146bb.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "陆伟教授主持会议",
+          "en": "Professor Wei Lu chairing the meeting"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/03-711cd7c7.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "伍轩远博士作报告",
+          "en": "Presentation by Dr. Xuanyuan Wu"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/04-ecd4a5af.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "林仁杰作报告",
+          "en": "Presentation by Renjie Lin"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/05-5dce0de3.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "戴葉琳博士讲解海报",
+          "en": "Dr. Yelin Dai presenting her poster"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/06-880c6ac8.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "余释然讲解海报",
+          "en": "Shiran Yu presenting her poster"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/07-bd1c50c3.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "陆伟教授为获奖者颁奖",
+          "en": "Professor Wei Lu presenting awards"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/08-426f5268.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "余释然获得最佳海报奖",
+          "en": "Shiran Yu receiving the Best Poster Award"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/09-eb7e9b57.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "同学们在签名板前合影",
+          "en": "Students at the signature board"
+        }
+      },
+      {
+        "src": "assets/images/gallery/2026-12-25-inc-annual-retrat-2026/10-2c4935b9.webp",
+        "width": 1600,
+        "height": 1067,
+        "caption": {
+          "zh": "研究所全体合影",
+          "en": "Institute group photo"
+        }
+      }
+    ]
   }
 ]
