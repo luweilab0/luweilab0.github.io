@@ -31,9 +31,9 @@
     "id": "hongjiang-yang",
     "role": {
       "zh": "副研究员",
-      "en": "Associate Researcher"
+      "en": "Associate Investigator"
     },
-    "group": "Associate Researcher"
+    "group": "Associate Investigator"
   },
   {
     "name": {
@@ -49,9 +49,9 @@
     "id": "liming-qin",
     "role": {
       "zh": "助理研究员",
-      "en": "Assistant Researcher"
+      "en": "Assistant Investigator"
     },
-    "group": "Assistant Researcher"
+    "group": "Assistant Investigator"
   },
   {
     "name": {
@@ -186,8 +186,8 @@
     },
     "email": "zhangsiyuan1@smart.org.cn",
     "bio": {
-      "zh": "",
-      "en": ""
+      "zh": "我研究特定 GABAᴀ 受体亚基的药理特性及其在突触传递中的作用，探索潜在的分子靶点。",
+      "en": "I study the pharmacological properties of specific GABAᴀ receptor subunits and their roles in synaptic transmission to identify potential molecular targets."
     },
     "photo": "assets/images/people/siyuan-zhang.webp",
     "id": "siyuan-zhang",

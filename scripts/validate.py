@@ -63,7 +63,7 @@ for lang in ['en','zh']:
   if area.get('image'):
    assert any(tag=='img' and (path.parent/a['src']).resolve()==ROOT/area['image'] for tag,a in parsed.tags)
 assert len(people)==19
-assert next(i for i,p in enumerate(people) if p['group']=='Associate Researcher')<next(i for i,p in enumerate(people) if p['group']=='Assistant Researcher')
+assert next(i for i,p in enumerate(people) if p['group']=='Associate Investigator')<next(i for i,p in enumerate(people) if p['group']=='Assistant Investigator')
 assert len([p for p in people if p['photo']])==19
 assert next(p for p in people if p['id']=='liming-qin')['photo']
 assert next(p for p in people if p['id']=='sifei-qin')['email']=='qsf414@126.com'
