@@ -129,6 +129,16 @@
             "The modulation of neural activity by immune factors represents an emerging and rapidly advancing research direction. The traditional view of cytokines as mere inflammatory mediators is being revised: under both physiological and pathological conditions, immune factors participate in the regulation of synaptic transmission and neuronal excitability. Understanding how immune factors modulate neural activity to influence fundamental brain functions—including perception, motivation, learning, and decision-making—constitutes one of our core research directions.",
             "Technically, we employ behavioral paradigms as a foundation to measure immune factor-induced changes in neurobehavioral outcomes. We further utilize patch-clamp recordings to resolve alterations in synaptic transmission and neuronal excitability, combine whole-brain imaging with calcium signal recordings to systematically localize neuronal populations responsive to specific immune factors, and apply pharmacological blockers and genetic tools to interrogate downstream signaling pathways. Through the integration of multiple techniques and multidimensional analyses, we aim to elucidate how immune factors regulate the activity of defined neuronal populations, thereby providing a foundation for understanding the direct modulation of neurobehavior by immune factors and offering new intervention strategies for related pathological conditions."
           ]
+        },
+        "inline_image": {
+          "after": 1,
+          "src": "assets/images/research/nav1-6-mouse-hippocampus.webp",
+          "width": 1152,
+          "height": 651,
+          "caption": {
+            "zh": "Nav1.6 钠通道在小鼠海马切片中的定位",
+            "en": "Nav1.6 sodium channel localization in mouse hippocampal sections"
+          }
         }
       },
       {

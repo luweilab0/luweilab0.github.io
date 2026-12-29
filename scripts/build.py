@@ -93,7 +93,18 @@ def make(page,lang):
    label='研究主题示意图' if lang=='zh' else 'Research concept illustration'
    w,h=area['image_size']
    media=f'<figure class="research-illustration"><img src="{asset(area["image"])}" alt="{ESC(v(area["title"])+" · "+label)}" width="{w}" height="{h}" loading="eager" decoding="async"><figcaption>{label}</figcaption></figure>'
-  paragraphs=''.join(f'<p>{ESC(text)}</p>'+(video if i==1 else '') for i,text in enumerate(area.get('paragraphs',{}).get(lang,[])))
+  paragraphs=''
+  for i,text in enumerate(area.get('paragraphs',{}).get(lang,[]),1):
+   paragraphs+=f'<p>{ESC(text)}</p>'
+   photo=area.get('inline_image')
+   if photo and i==photo['after']:
+    caption=ESC(v(photo['caption']))
+    url=asset(photo['src'])
+    paragraphs+=f'''<figure class="research-illustration inline-film">
+     <a href="{url}" target="_blank" rel="noopener"><img src="{url}" width="{photo['width']}" height="{photo['height']}" alt="{caption}" loading="lazy" decoding="async"></a>
+     <figcaption>{caption}</figcaption></figure>'''
+   if i==2:
+    paragraphs+=video
   body=f'<main id="content" class="page research-detail">{media}<article class="research-article"><h1 class="page-title">{ESC(v(area.get("detail_title",area["title"])))}</h1><div class="prose">{paragraphs}</div><a class="research-back" href="{link("research")}">← {t("research-back")}</a></article></main>'
  elif page=='members':
   groups=[]
