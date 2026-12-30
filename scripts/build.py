@@ -95,7 +95,9 @@ def make(page,lang):
    media=f'<figure class="research-illustration"><img src="{asset(area["image"])}" alt="{ESC(v(area["title"])+" · "+label)}" width="{w}" height="{h}" loading="eager" decoding="async"><figcaption>{label}</figcaption></figure>'
   paragraphs=''
   for i,text in enumerate(area.get('paragraphs',{}).get(lang,[]),1):
-   paragraphs+=f'<p>{ESC(text)}</p>'
+   level=area.get('heading_levels',{}).get(str(i))
+   tag=f'h{level}' if level else 'p'
+   paragraphs+=f'<{tag}>{ESC(text)}</{tag}>'
    photo=area.get('inline_image')
    if photo and i==photo['after']:
     caption=ESC(v(photo['caption']))

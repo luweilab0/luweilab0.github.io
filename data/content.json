@@ -221,6 +221,41 @@
         "category_heading": {
           "zh": "转化神经科学与药物研发",
           "en": "Translational Neuroscience and Drug Development"
+        },
+        "paragraphs": {
+          "zh": [
+            "我们致力于为神经系统疾病和神经精神疾病开发新型脑靶向药物。我们寻找与疾病相关的分子靶点，解析它们在神经元信号传导、突触功能和神经环路调控中的作用，推动基础研究成果转化为有效的治疗策略。",
+            "研究重点",
+            "1. 从疾病机制出发发现药物靶点",
+            "我们研究脑疾病背后的分子信号通路，重点关注与疾病相关的激酶信号传导、突触功能障碍和神经环路异常，旨在发现并验证可用于治疗的新靶点。",
+            "2. 脑靶向药物的设计与优化",
+            "我们运用药物化学方法，依据分子结构优化候选小分子，提高其对靶点的作用效力和选择性，增强其穿越血脑屏障的能力，并改善其药理学特性。",
+            "3. 临床前药理学与安全性评价",
+            "我们结合生化检测、细胞模型、药代动力学研究、电生理技术和行为学评估，系统评价药物的疗效、与靶点的结合程度、脑内暴露水平及安全性。",
+            "4. 药物转化研究",
+            "我们结合分子机制研究成果与药理学和临床前研究证据，推动有潜力的候选药物进入后续研发阶段，探索其临床应用前景。",
+            "我们的最终目标是将基础神经科学与药物化学相结合，推动新一代脑疾病治疗药物的研发。"
+          ],
+          "en": [
+            "Our research focuses on developing innovative, brain-targeted therapeutics for neurological and neuropsychiatric disorders. By identifying disease-associated molecular targets and elucidating their roles in neuronal signaling, synaptic function, and neural circuit regulation, we aim to translate fundamental discoveries into effective therapeutic strategies.",
+            "Research Focus",
+            "1. Mechanism-Driven Target Discovery",
+            "We investigate molecular signaling pathways underlying brain disorders, with particular emphasis on disease-associated kinase signaling, synaptic dysfunction, and neural circuit abnormalities. Our goal is to identify and validate novel, therapeutically actionable targets.",
+            "2. Brain-Targeted Drug Design and Optimization",
+            "We employ medicinal chemistry and structure-guided molecular optimization to develop small-molecule candidates with improved target potency, selectivity, blood–brain barrier penetration, and pharmacological properties.",
+            "3. Preclinical Pharmacology and Safety Evaluation",
+            "We integrate biochemical assays, cellular models, pharmacokinetic studies, electrophysiological approaches, and behavioral assessments to characterize drug efficacy, target engagement, brain exposure, and safety profiles.",
+            "4. Translational Drug Development",
+            "By integrating molecular mechanisms with pharmacological and preclinical evidence, we aim to advance promising drug candidates toward further development and potential clinical applications.",
+            "Our ultimate goal is to bridge fundamental neuroscience and medicinal chemistry, enabling the development of next-generation therapeutics for brain disorders."
+          ]
+        },
+        "heading_levels": {
+          "2": 2,
+          "3": 3,
+          "5": 3,
+          "7": 3,
+          "9": 3
         }
       }
     ],
