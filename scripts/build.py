@@ -143,6 +143,8 @@ def make(page,lang):
    platform='深圳医学科学院大型仪器共享平台' if lang=='zh' else 'SMART Shared Instrument Platform'
    entries=f'<a class="equipment-link" href="https://equipbooking.smart.org.cn/Home/Index?XPath=000" target="_blank" rel="noopener">{platform} ↗</a>'
    heading='本实验室设备' if lang=='zh' else 'Our Lab Equipment'
+   overview_alt='实验室位置与室内外环境' if lang=='zh' else 'Laboratory location, workspaces and surroundings'
+   entries+=f'<img src="{asset("assets/images/lab-overview.webp")}" alt="{overview_alt}" width="1920" height="1076" loading="eager" style="display:block;width:100%;height:auto;margin-top:24px" decoding="async">'
    entries+=f'<h2 class="equipment-heading">{heading}</h2>'
    for group in json.loads((ROOT/'data/equipment.json').read_text(encoding='utf-8')):
     entries+=f'<section class="equipment"><h3>{ESC(v(group["title"]))}</h3><div class="album-grid">'
