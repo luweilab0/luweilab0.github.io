@@ -58,7 +58,8 @@ def make(page,lang):
  institute=ESC(v(D["institute"]))
  if page=='home':
   institute=f'<a href="https://smart.org.cn/">{institute}</a>'
- footer=f'<footer class="site-footer"><span>© 2026 {v(D["brand"])}</span><span>{institute}</span></footer>'
+ counter='<div class="lab-views" hidden></div>' if page!='404' else ''
+ footer=f'<footer class="site-footer"><span>© 2026 {v(D["brand"])}</span><span>{institute}</span>{counter}</footer>'
  body=''
  if page=='home':
   body=f'<main id="content" class="home-main"><div class="hero-copy"><h1>{v(D["home"]["title"])}</h1><p>{v(D["home"]["intro"])}</p><a class="outline-button" href="{link("research")}">{v(D["home"]["button"])}</a></div></main>'
@@ -173,7 +174,7 @@ def make(page,lang):
  alternate=''.join(f'<link rel="alternate" hreflang="{l}" href="https://luweilab.com/{route(page,"zh" if l=="zh-CN" else "en").replace("index.html","")}">' for l in ['en','zh-CN','x-default'])
  preload=f'<link rel="preload" as="image" href="{asset("assets/images/backgrounds/home-neurons.webp")}" media="(min-width: 761px)"><link rel="preload" as="image" href="{asset("assets/images/backgrounds/home-neurons-mobile.webp")}" media="(max-width: 760px)">' if page=='home' else ''
  doc=f'''<!doctype html>
-<html lang="{'zh-CN' if lang=='zh' else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{ESC(title)}</title><meta name="description" content="{ESC(desc)}"><meta name="theme-color" content="#14251d"><link rel="canonical" href="{canonical}">{alternate}<meta property="og:title" content="{ESC(title)}"><meta property="og:description" content="{ESC(desc)}"><meta property="og:url" content="{canonical}"><meta property="og:type" content="website"><meta property="og:image" content="https://luweilab.com/assets/images/backgrounds/home-neurons.webp"><link rel="icon" type="image/svg+xml" href="{asset('assets/favicon.svg')}">{preload}<link rel="stylesheet" href="{asset('assets/site.css')}"><script src="{asset('assets/site.js')}" defer></script></head>
+<html lang="{'zh-CN' if lang=='zh' else 'en'}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>{ESC(title)}</title><meta name="description" content="{ESC(desc)}"><meta name="theme-color" content="#14251d"><link rel="canonical" href="{canonical}">{alternate}<meta property="og:title" content="{ESC(title)}"><meta property="og:description" content="{ESC(desc)}"><meta property="og:url" content="{canonical}"><meta property="og:type" content="website"><meta property="og:image" content="https://luweilab.com/assets/images/backgrounds/home-neurons.webp"><link rel="icon" type="image/svg+xml" href="{asset('assets/favicon.svg')}">{preload}<link rel="stylesheet" href="{asset('assets/site.css')}"><script src="{asset('assets/site.js')}" defer></script><script src="{asset('assets/views.js')}" defer></script></head>
 <body class="{'home' if page=='home' else 'interior'}" data-language="{lang}"><a class="skip-link" href="#content">{t('skip')}</a>{header}{body}{footer}</body></html>'''
  dest.parent.mkdir(parents=True,exist_ok=True);dest.write_text(doc,encoding='utf-8')
 
